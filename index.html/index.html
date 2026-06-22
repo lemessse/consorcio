@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consórcio Premium | Simule Conquistas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Menu -->
+    <header class="navbar">
+        <div class="logo">Consórcio<span>Premium</span></div>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="imoveis.html">Imóveis</a>
+            <a href="veiculos.html">Veículos</a>
+            <a href="falar-com-consultor.html" class="btn-nav">Falar com Consultor</a>
+        </nav>
+    </header>
+
+    <!-- Seção Principal com Simulador -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Conquiste seu imóvel ou veículo sem pagar juros.</h1>
+            <p>Faça uma simulação rápida e descubra a parcela ideal para o seu bolso.</p>
+        </div>
+
+        <div class="simulator-card">
+            <h3>Simule seu Consórcio</h3>
+            
+            <label for="tipo-bem">O que deseja conquistar?</label>
+            <select id="tipo-bem">
+                <option value="imovel">Imóvel (Taxa: 1.2% a.a)</option>
+                <option value="veiculo">Automóvel (Taxa: 1.5% a.a)</option>
+            </select>
+
+            <label for="valor-credito">Valor do Crédito: <span id="label-credito">R$ 100.000</span></label>
+            <input type="range" id="valor-credito" min="30000" max="500000" step="5000" value="100000">
+
+            <label for="prazo">Prazo do Plano: <span id="label-prazo">120 meses</span></label>
+            <input type="range" id="prazo" min="36" max="200" step="12" value="120">
+
+            <div class="result-box">
+                <p>Parcela Estimada:</p>
+                <h2 id="resultado-parcela">R$ 933,33</h2>
+            </div>
+
+            <button class="btn-submit" onclick="enviarLead()">Quero esta vaga</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
